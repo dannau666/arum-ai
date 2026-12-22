@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090a0c">
+  <title>AURUM AI — Gold Intelligence</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#"><span class="brand-mark">Au</span><span>AURUM <b>AI</b><small>GOLD INTELLIGENCE</small></span></a>
+      <div class="top-status"><span class="pulse"></span><span id="connection">MENUNGGU DATA</span></div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <p class="eyebrow">MARKET INTELLIGENCE PLATFORM · FOUNDATION 0.1</p>
+        <h1>Understand gold.<br><em>Beyond the price.</em></h1>
+        <p class="intro">Satu pusat analisis untuk pasar emas global dan estimasi nilai emas Indonesia.</p>
+      </section>
+
+      <section class="section-head">
+        <div><p class="eyebrow">LIVE MARKET SNAPSHOT</p><h2>Market overview</h2></div>
+        <button id="refresh" class="refresh">↻ <span>Perbarui</span></button>
+      </section>
+
+      <section class="metrics">
+        <article class="metric-card featured">
+          <p>GOLD SPOT · XAU/USD</p>
+          <div class="metric-value" id="gold-price">—</div>
+          <span class="metric-unit">USD / troy ounce</span>
+          <span class="source-status" id="gold-status">Menunggu sumber data</span>
+        </article>
+        <article class="metric-card">
+          <p>USD / IDR</p>
+          <div class="metric-value" id="fx-price">—</div>
+          <span class="metric-unit">Rupiah per USD</span>
+          <span class="source-status" id="fx-status">Menunggu sumber data</span>
+        </article>
+        <article class="metric-card">
+          <p>ESTIMASI EMAS INDONESIA</p>
+          <div class="metric-value" id="gram-price">—</div>
+          <span class="metric-unit">IDR / gram · nilai spot teoritis</span>
+          <span class="source-status">Belum termasuk premium dan pajak</span>
+        </article>
+      </section>
+
+      <section class="lower-grid">
+        <article class="panel">
+          <p class="eyebrow">DATA INTEGRITY</p>
+          <h3>Status sumber data</h3>
+          <div class="source-row"><span>Gold API</span><strong id="gold-source-state">Belum diperiksa</strong></div>
+          <div class="source-row"><span>Frankfurter FX</span><strong id="fx-source-state">Belum diperiksa</strong></div>
+          <p class="small-note" id="updated">Belum ada pembaruan.</p>
+        </article>
+        <article class="panel">
+          <p class="eyebrow">MODEL STATUS</p>
+          <h3>Prediction engine</h3>
+          <div class="model-state"><span class="model-dot"></span><div><b>Belum dilatih</b><small>Menunggu pengumpulan data historis yang tervalidasi.</small></div></div>
+          <p class="small-note">Kami tidak akan menampilkan prediksi sebelum tersedia data dan hasil backtesting yang memadai.</p>
+        </article>
+      </section>
+
+      <section class="disclaimer">
+        <b>Catatan metodologi</b>
+        <p>Estimasi IDR/gram dihitung dari harga spot XAU/USD × kurs USD/IDR ÷ 31,1034768. Angka ini bukan harga jual atau buyback Antam, UBS, maupun Pegadaian. Data kurs merupakan kurs referensi dan dapat berbeda dari kurs pasar transaksi.</p>
+      </section>
+    </main>
+    <footer><span>AURUM AI © 2026</span><span>DATA-DRIVEN · TRANSPARENT · TESTABLE</span></footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
